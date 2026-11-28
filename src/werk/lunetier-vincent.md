@@ -12,3 +12,5 @@ og_image: /images/lunetier-vincent-vitrine.webp
 
 Branding en belettering en zo meer.
 
+![](/images/lunetier-vincent-vitrine.webp)
+
