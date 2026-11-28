@@ -88,7 +88,7 @@ content:
       - { name: project_location, label: Plaats / Stad, type: string }
       - name: project_type
         label: Soort Project (Type)
-        type: multiselect
+        type: checkbox
         required: true
         options:
           values: ["Logo", "Huistijl", "Web", "Campagne"]
