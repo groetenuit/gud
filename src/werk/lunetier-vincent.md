@@ -4,6 +4,7 @@ metatitle: Logo & huisstijl voor Lunetier Vincent
 description: Dat ziet er goed uit
 project_type: Campagne
 featured_image: /images/lunetier-vincent-vitrine.webp
+og_image: /images/lunetier-vincent-vitrine.webp
 ---
 # Lunetier Vincent
 
