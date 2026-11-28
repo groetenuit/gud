@@ -10,5 +10,5 @@ og_image: /images/lunetier-vincent-vitrine.webp
 
 ## Dat ziet er goed uit.
 
-Branding en belettering
+Branding en belettering en zo meer.
 
