@@ -88,9 +88,10 @@ content:
       - { name: project_location, label: Plaats / Stad, type: string }
       - name: project_type
         label: Soort Project (Type)
-        type: checkbox
+        type: select
         required: true
         options:
+          multiple: true
           values: ["Logo", "Huistijl", "Web", "Campagne"]
       - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
       - { name: featured_image, label: Project Afbeelding (Linkerkolom), type: image }
