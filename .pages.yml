@@ -91,7 +91,7 @@ content:
         type: select
         required: true
         options:
-          values: ["Campagne", "Editoriaal", "Eigen werk"]
+          values: ["Logo", "Huistijl", "Web", "Campagne"]
       - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
       - { name: featured_image, label: Project Afbeelding (Linkerkolom), type: image }
       - { name: og_image, label: Uitgelichte Afbeelding (Social Media - 1200x630), type: image }
