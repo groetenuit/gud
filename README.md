@@ -33,3 +33,28 @@ Open `src/_data/nav.json` en wijzig, voeg toe of verwijder een regel. Het menu e
 1. Zet `origin` in `src/_data/site.json` op je domein (bv. `https://www.broesdoes.be`).
 2. Verwijder in `.github/workflows/static.yml` het blok `env: PATH_PREFIX: ...`.
 3. Maak `src/CNAME` aan met je domein en voeg `eleventyConfig.addPassthroughCopy("src/CNAME");` toe aan `eleventy.config.js`.
+
+## Beelden van een project (projectpagina)
+
+Op een projectpagina staan alle beelden naast elkaar in één horizontale baan. Elk beeld is even hoog als het venster
+en het dichtstbijzijnde beeld klikt bij het scrollen magnetisch in het midden (scroll-snap). Op een desktop beweegt het
+muiswiel één beeld per keer, de pijltjestoetsen werken ook; op telefoon en trackpad veeg je zijwaarts.
+
+De beelden staan in het projectbestand (`src/werk/<project>.md`), of in Pages CMS onder "Beelden op de projectpagina":
+
+```yaml
+beelden:
+  - afbeelding: /images/voorbeeld-1.webp
+    alt: Beschrijving voor schermlezers (leeg = projecttitel)
+    tooltip: Optionele tekst bij dit beeld   # leeg = geen tooltip
+  - afbeelding: /images/voorbeeld-2.webp
+```
+
+- De volgorde in de lijst is de volgorde op de pagina.
+- Een beeld met tooltip krijgt een andere cursor. De tooltip verschijnt bij hover, bij focus met het toetsenbord en
+  bij klikken of tikken (dan blijft hij staan tot je opnieuw klikt, Esc drukt of ergens anders klikt).
+- Zonder `beelden:` toont de pagina `featured_image` als enig beeld.
+- Ruimte tussen de beelden: zet `--p-gap` in `.p-baan` (sectie 9 van `style.css`) op bv. `1rem`. Standaard sluiten de beelden aan.
+- De cursor staat in `--cursor-tip` (zelfde plaats).
+- Beelden breder dan het scherm (een panorama, of bijna elke liggende foto op een telefoon) scroll je vrij door.
+  Ze klikken pas vast op hun beginrand.
