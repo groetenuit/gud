@@ -1,27 +1,42 @@
 ---
 layout: default
 ---
-<section class="p-hero grid12">
-  <div class="ph ph--3" style="view-transition-name: b-{{ page.fileSlug }}; view-transition-class: beeld">
-    {%- if featured_image %}
-    <img src="{{ featured_image | url }}" alt="{{ title }}">
-    {%- endif %}
-  </div>
-  <div class="p-hero-text">
-    <h1>{{ title }}</h1>
-    <dl class="facts">
-      {%- if project_year %}
-      <div><dt>Jaar</dt><dd>{{ project_year }}</dd></div>
+{%- comment -%}
+  Projectpagina: alle beelden van het project naast elkaar in een horizontale baan.
+  De beelden komen uit "beelden:" in het projectbestand (src/werk/<project>.md).
+  Per beeld: afbeelding, alt (optioneel) en tooltip (optioneel).
+  Zonder "beelden:" wordt featured_image als enig beeld getoond.
+  Tekst en feiten (jaar, plaats, type) staan hier nog niet: die komen in een volgende stap.
+{%- endcomment -%}
+<div class="p-baan" data-baan role="region" aria-label="{{ title }}: beelden" tabindex="0">
+  <h1 class="sr-only">{{ title }}</h1>
+
+  {%- if beelden and beelden.size > 0 %}
+    {%- for b in beelden %}
+      {%- if b.afbeelding and b.afbeelding != blank %}
+        {%- assign alt = b.alt | default: title %}
+        {%- assign tip = b.tooltip | default: "" | strip %}
+  <figure class="p-beeld{% if tip != '' %} heeft-tip{% endif %}"{% if forloop.first %} style="view-transition-name: b-{{ page.fileSlug }}; view-transition-class: beeld"{% endif %}>
+        {%- if tip != "" %}
+    <button type="button" class="p-knop" aria-describedby="tip-{{ forloop.index }}">
+      <img src="{{ b.afbeelding | url }}" alt="{{ alt | escape }}" decoding="async" draggable="false">
+    </button>
+    <figcaption class="p-tip" id="tip-{{ forloop.index }}" role="tooltip">{{ tip | escape | newline_to_br }}</figcaption>
+        {%- else %}
+    <img src="{{ b.afbeelding | url }}" alt="{{ alt | escape }}" decoding="async" draggable="false">
+        {%- endif %}
+  </figure>
       {%- endif %}
-      {%- if project_location %}
-      <div><dt>Plaats</dt><dd>{{ project_location }}</dd></div>
-      {%- endif %}
-      {%- if project_type %}
-      <div><dt>Type</dt><dd>{{ project_type }}</dd></div>
-      {%- endif %}
-    </dl>
-    <div class="p-tekst">
-      {{ content }}
-    </div>
-  </div>
-</section>
+    {%- endfor %}
+
+  {%- elsif featured_image %}
+  <figure class="p-beeld" style="view-transition-name: b-{{ page.fileSlug }}; view-transition-class: beeld">
+    <img src="{{ featured_image | url }}" alt="{{ title | escape }}" decoding="async" draggable="false">
+  </figure>
+
+  {%- else %}
+  <figure class="p-beeld p-leeg">
+    <p>Nog geen beelden voor dit project.</p>
+  </figure>
+  {%- endif %}
+</div>
