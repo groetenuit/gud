@@ -94,8 +94,19 @@ content:
           multiple: true
           values: ["Logo", "Huistijl", "Web", "Campagne"]
       - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
-      - { name: featured_image, label: Project Afbeelding (Linkerkolom), type: image }
+      - { name: featured_image, label: Afbeelding voor het projectoverzicht (tegel), type: image }
       - { name: og_image, label: Uitgelichte Afbeelding (Social Media - 1200x630), type: image }
+      - name: beelden
+        label: Beelden op de projectpagina (staan in deze volgorde naast elkaar)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.afbeelding}"
+        fields:
+          - { name: afbeelding, label: Afbeelding, type: image, required: true }
+          - { name: alt, label: Alt-tekst (beschrijf wat er te zien is; leeg = projecttitel), type: string }
+          - { name: tooltip, label: Tooltip (optioneel; leeg = geen tooltip en geen aangepaste cursor), type: text }
       - { name: body, label: Project Omschrijving, type: rich-text }
     view:
       primary: title
