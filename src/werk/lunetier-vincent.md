@@ -12,6 +12,7 @@ beelden:
   - afbeelding: /images/portret-hond-billie.webp
     alt: ckcldkdlmfkd
     tooltip: Dit is Billie
+  - afbeelding: /images/Screenshot 2026-11-07 at 15.46.15.png
   - afbeelding: /images/dummy.webp
     tooltip: fgfgfgfgf fgf
 ---
