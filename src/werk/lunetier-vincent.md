@@ -6,6 +6,7 @@ project_type:
   - Logo
   - Huistijl
   - Web
+kleur: Blauw
 featured_image: /images/lunetier-vincent-vitrine.webp
 og_image: /images/lunetier-vincent-vitrine.webp
 beelden:
