@@ -48,8 +48,8 @@ blokken:
       toegankelijk voor iedereen.
 
 
-      Ik ontwerp [websites zonder poespas](website-en-webontwikkeling), maar mét
-      pit.
+      Ik ontwerp [websites zonder poespas](/website-en-webontwikkeling), maar
+      mét pit.
 ---
 Ik ben Kris, ontwerper. In een vorig leven was ik founding father van [Omygod](https://omygod.be/). Na ruim 24 jaar besloot ik mijn carrière een andere wending te geven met minder moeten en meer mogen. Vanuit die optiek heb ik Groeten uit Dendermonde opgestart, een grafisch ontwerpbureau waar fijne opdrachten en het uitwerken van eigen ideeën centraal staan.
 
