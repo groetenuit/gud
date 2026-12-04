@@ -15,7 +15,7 @@ components:
     fields:
       - { name: kleur, label: Achtergrondkleur, type: select, required: true, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
       - { name: anker, label: Anker-naam voor interne links (optioneel, bijv. logo of web), type: string }
-      - { name: inhoud, label: Inhoud van het blok (gebruik Kop 1 of Kop 2 voor titels), type: rich-text, required: true }
+      - { name: inhoud, label: Inhoud van het blok (gebruik Kop 1 of Kop 2 voor titels), type: rich-text, required: true, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
 
 content:
   # Losse pagina's
@@ -31,7 +31,7 @@ content:
       - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
       - { name: og_image, label: Uitgelichte Afbeelding (Social Media - 1200x630), type: image }
       - { name: blokken, component: schermblokken }
-      - { name: body, label: Extra Inhoud (optioneel), type: rich-text }
+      - { name: body, label: Extra Inhoud (optioneel), type: rich-text, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
 
   - name: services
     label: Services
@@ -45,7 +45,7 @@ content:
       - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
       - { name: og_image, label: Uitgelichte Afbeelding (Social Media - 1200x630), type: image }
       - { name: blokken, component: schermblokken }
-      - { name: body, label: Extra Inhoud (optioneel), type: rich-text }
+      - { name: body, label: Extra Inhoud (optioneel), type: rich-text, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
 
   - name: contact
     label: Contactpagina
@@ -59,7 +59,7 @@ content:
       - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
       - { name: featured_image, label: Afbeelding (Linkerkolom), type: image }
       - { name: og_image, label: Uitgelichte Afbeelding (Social Media - 1200x630), type: image }
-      - { name: body, label: Inhoud, type: rich-text }
+      - { name: body, label: Inhoud, type: rich-text, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
 
   - name: voorwaarden
     label: Voorwaarden
@@ -72,7 +72,29 @@ content:
       - { name: layout, label: Layout, type: string, default: contact-layout, hidden: true }
       - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
       - { name: og_image, label: Uitgelichte Afbeelding (Social Media - 1200x630), type: image }
-      - { name: body, label: Inhoud, type: rich-text }
+      - { name: body, label: Inhoud, type: rich-text, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
+
+  # Landingspagina's: losse pagina's rechtstreeks in src/ (bv. website-en-webontwikkeling.md).
+  # De bestandsnaam wordt de url: webdesign.md is te vinden op /webdesign/.
+  # Nieuwe pagina's maak je hier aan; ze worden automatisch een pagina op de site.
+  # Staat er in src/ een bestand dat hier niet in hoort? Zet de bestandsnaam dan bij "exclude".
+  - name: paginas
+    label: Landingspagina's
+    type: collection
+    path: src
+    subfolders: false
+    exclude: [index.md, services.md, contact.md, voorwaarden.md, portfolio.html]
+    filename: "{primary}.md"
+    fields:
+      - { name: title, label: Pagina Titel, type: string, required: true }
+      - { name: description, label: Meta Description (voor zoekmachines, ongeveer 150 tekens), type: string, required: true }
+      - { name: layout, label: Layout, type: string, default: home, hidden: true }
+      - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
+      - { name: og_image, label: Uitgelichte Afbeelding (Social Media - 1200x630), type: image }
+      - { name: blokken, component: schermblokken }
+      - { name: body, label: Extra Inhoud (optioneel), type: rich-text, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
+    view:
+      primary: title
 
   # Portfolio: één bestand per project in src/werk
   - name: werk
@@ -107,6 +129,6 @@ content:
           - { name: afbeelding, label: Afbeelding, type: image, required: true }
           - { name: alt, label: Alt-tekst (beschrijf wat er te zien is; leeg = projecttitel), type: string }
           - { name: tooltip, label: Tooltip (optioneel; leeg = geen tooltip en geen aangepaste cursor), type: text }
-      - { name: body, label: Project Omschrijving, type: rich-text }
+      - { name: body, label: Project Omschrijving, type: rich-text, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
     view:
       primary: title
