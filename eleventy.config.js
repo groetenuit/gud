@@ -6,6 +6,17 @@ import markdownIt from "markdown-it";
 const pathPrefix = process.env.PATH_PREFIX || "/";
 
 export default function (eleventyConfig) {
+  // Links en afbeeldingen die je in Pages CMS typt als "/services/" of "/werk/billie/" kennen de
+  // map van de site niet. Staat de site in een submap (GitHub Pages: "/gud/"), dan zet deze stap
+  // die map er alsnog voor. Wat al een voorvoegsel heeft (links uit de templates), blijft ongemoeid.
+  eleventyConfig.addTransform("pad-voorvoegsel", function (content) {
+    const voorvoegsel = pathPrefix.replace(/\/+$/, ""); // "/gud/" wordt "/gud"; "/" wordt ""
+    if (!voorvoegsel || !(this.page?.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/(\s(?:href|src|poster)=")(\/(?!\/)[^"]*)(")/g, (hele, voor, pad, na) =>
+      pad === voorvoegsel || pad.startsWith(voorvoegsel + "/") ? hele : voor + voorvoegsel + pad + na
+    );
+  });
+
   // Zet Markdown om naar HTML (nodig voor rich-text velden in Pages CMS)
   const md = markdownIt({ html: true, breaks: true, linkify: true });
   eleventyConfig.addFilter("markdownify", (content) => {

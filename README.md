@@ -58,3 +58,35 @@ beelden:
 - De cursor staat in `--cursor-tip` (zelfde plaats).
 - Beelden breder dan het scherm (een panorama, of bijna elke liggende foto op een telefoon) scroll je vrij door.
   Ze klikken pas vast op hun beginrand.
+
+## Links naar andere pagina's (in Pages CMS)
+
+In elk rich-text veld kies je **Link** en typ je het pad van de pagina, beginnend met een `/` en eindigend op een `/`:
+
+| Naar | Typ |
+| --- | --- |
+| Homepagina | `/` |
+| Services | `/services/` |
+| Contact | `/contact/` |
+| Portfolio-overzicht | `/portfolio/` |
+| Een landingspagina | `/website-en-webontwikkeling/` (de bestandsnaam) |
+| Een project | `/werk/<bestandsnaam van het project>/`, bv. `/werk/billie/` |
+| Een blok op een pagina | `/services/#logo` (het anker dat je bij het blok invult) |
+| Buiten de site | de volledige url, bv. `https://voorbeeld.be` |
+
+Staat de site in een submap (GitHub Pages: `/gud/`), dan zet `eleventy.config.js` die map er bij het bouwen zelf voor
+(stap "pad-voorvoegsel"). Typ in Pages CMS dus altijd het pad zonder die map. Dit geldt ook voor afbeeldingen die je in
+een tekst plaatst. Werkt de link niet in de visuele editor, schakel dan naar **Source** en schrijf `[tekst](/services/)`.
+
+## Landingspagina's (zoals website-en-webontwikkeling.md)
+
+In Pages CMS staan ze onder **Landingspagina's**. Het zijn gewone pagina's in de map `src/`: de bestandsnaam is de url,
+`webdesign.md` staat dus op `/webdesign/`. Je bouwt ze op met "Schermvullende blokken", net als bij Services:
+elk blok heeft een achtergrondkleur, een optioneel anker en een tekst met koppen.
+
+**Een nieuwe pagina maken:** kies Landingspagina's, daarna een nieuw item. Vul titel, meta description en de blokken in en
+sla op. Controleer de bestandsnaam: die wordt de url, dus liefst kort en zonder spaties (`logo-en-huisstijl`).
+De pagina staat dan op de site, maar niet in het menu. Verwijs ernaar met een link in een tekst, bv. `/webdesign/`.
+
+**Een bestand in `src/` dat hier niet bij hoort?** Zet de bestandsnaam bij `exclude` van de collectie "paginas" in `.pages.yml`.
+Nu staan daar `index.md`, `services.md`, `contact.md`, `voorwaarden.md` en `portfolio.html`, want die hebben hun eigen plek in het CMS.
