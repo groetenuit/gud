@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{%- comment -%}
+  Landingspagina: kleine titel (h3) bovenaan, grote titel (h1), een smalle tekstkolom
+  met tussentitels (h2) en een grote afbeelding rechtsonder (featured_image).
+{%- endcomment -%}
+<article class="landing">
+  {{ content }}
+  {%- if featured_image and featured_image != blank %}
+  <img class="landing-beeld" src="{{ featured_image | url }}" alt="{{ featured_image_alt | default: '' | escape }}" decoding="async">
+  {%- endif %}
+</article>
