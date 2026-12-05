@@ -21,13 +21,13 @@ blokken:
 
   - kleur: Geel
     anker: "#logo"
-    inhoud: >+
+    inhoud: >-
       # Logo en huisstijl
 
 
       Een sterk merk onderscheidt zich met een sterke huisstijl. Ik ontwerp
-      logo’s en huisstijlen die kloppen. In kleur, vorm én gevoel.
-
+      [logo’s en huisstijlen](/ontwerp-logo-en-huisstijl) die kloppen. In kleur,
+      vorm én gevoel.
   - kleur: Donkerbruin
     anker: "#jaarverslagen"
     inhoud: >+
