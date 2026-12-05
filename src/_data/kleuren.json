@@ -6,5 +6,7 @@
   "Blauw":       { "label": "Blauw",       "bg": "var(--blauw)",       "ink": "var(--wit)" },
   "mist":        { "label": "Mist",        "bg": "var(--mist)",        "ink": "var(--zwart)" },
   "lavendel":    { "label": "Lavendel",    "bg": "var(--lavendel)",    "ink": "var(--zwart)" },
-  "nacht":       { "label": "Nacht",       "bg": "var(--nacht)",       "ink": "var(--creme)" }
+  "nacht":       { "label": "Nacht",       "bg": "var(--nacht)",       "ink": "var(--creme)" },
+  "rood-licht":  { "label": "Rood, lichte tekst", "bg": "var(--rood)", "ink": "var(--creme)" },
+  "roos-rood":   { "label": "Roos, rode tekst",   "bg": "var(--roos)", "ink": "var(--rood)" }
 }
