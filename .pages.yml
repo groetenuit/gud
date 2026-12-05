@@ -88,11 +88,27 @@ content:
     fields:
       - { name: title, label: Pagina Titel, type: string, required: true }
       - { name: description, label: Meta Description (voor zoekmachines, ongeveer 150 tekens), type: string, required: true }
-      - { name: layout, label: Layout, type: string, default: home, hidden: true }
-      - { name: kleur, label: Achtergrondkleur inhoud, type: select, options: { values: ["Rood", "Donkerbruin", "Geel", "Roos", "Blauw", "mist", "lavendel", "nacht"] } }
-      - { name: og_image, label: Uitgelichte Afbeelding (Social Media - 1200x630), type: image }
-      - { name: blokken, component: schermblokken }
-      - { name: body, label: Extra Inhoud (optioneel), type: rich-text, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
+      - { name: layout, label: Layout, type: string, default: landing, hidden: true }
+      - name: kleur
+        label: Kleuren van de pagina
+        type: select
+        default: rood-licht
+        options:
+          values:
+            - { value: rood-licht, label: "Rood met lichte tekst" }
+            - { value: roos-rood, label: "Roos met rode tekst" }
+            - { value: Donkerbruin, label: "Donkerbruin" }
+            - { value: Geel, label: "Geel" }
+            - { value: Blauw, label: "Blauw" }
+            - { value: mist, label: "Mist" }
+            - { value: lavendel, label: "Lavendel" }
+            - { value: nacht, label: "Nacht" }
+      - { name: featured_image, label: Afbeelding rechtsonder op de pagina (liefst met transparante achtergrond, png/svg/webp), type: image }
+      - { name: og_image, label: Afbeelding voor social media (1200x630), type: image }
+      - name: body
+        label: Inhoud van de pagina
+        type: rich-text
+        description: "Opbouw: eerst een kleine titel (Heading 3, bovenaan links), dan de grote titel (Heading 1), daarna de alinea's met tussentitels in vet (Heading 2). Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Extern: de volledige url, bv. https://voorbeeld.be."
     view:
       primary: title
 
