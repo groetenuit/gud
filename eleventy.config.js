@@ -32,6 +32,7 @@ export default function (eleventyConfig) {
   // Zo blijven de bestaande "layout: default" in je pagina's (en in Pages CMS) werken
   eleventyConfig.addLayoutAlias("default", "default.html");
   eleventyConfig.addLayoutAlias("home", "home.html");
+  eleventyConfig.addLayoutAlias("landing", "landing.html");
   eleventyConfig.addLayoutAlias("project", "project.html");
   eleventyConfig.addLayoutAlias("contact-layout", "contact-layout.html");
 
