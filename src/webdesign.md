@@ -1,18 +1,18 @@
 ---
-title: Webdesign
-description: Less is more. Zeker online. Een goede website is duidelijk, snel & toegankelijk voor iedereen. Ik ontwerp sites zonder poespas, maar mét pit. I ❤️ webdesign.
+title: Grafisch ontwerp
+description: >-
+  Less is more. Zeker online. Een goede website is duidelijk, snel &
+  toegankelijk voor iedereen. Ik ontwerp sites zonder poespas, maar mét pit. I
+  ❤️ webdesign.
 layout: landing
 kleur: roos-rood
-featured_image: /images/landing-W.svg
 ---
-### Less is more. Zeker online.
+Vanuit mijn hometown Dendermonde (het bruisende New York van de Scheldevallei) ontwerp ik logo’s, huisstijlen, onberispelijke bladspiegels en toegankelijke websites.
 
-# Webdesign
+## Toegankelijk.
 
-Een goede website is duidelijk, toegankelijk en loopt als een tierelier.
+Tekst over toegankelijke pdf’s. Gespecialiseerd in rapporten.
 
-Ik ontwerp websites zonder poespas, maar mét pit.
+## Druk. Druk. Druk.
 
-## Zo doen we dat.
-
-Meer over mijn aanpak lees je bij [webdesign & ontwikkeling](/website-en-webontwikkeling/).
+Jaarverslag of brochure. Mat, glossy of old skool letterpress. Drukwerk is mijn speeltuin. Met een zwak voor typografie en uitgekiende bladspiegels zorg ik voor drukwerk dat magisch voelt.
