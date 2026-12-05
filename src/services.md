@@ -30,14 +30,13 @@ blokken:
       vorm én gevoel.
   - kleur: Donkerbruin
     anker: "#jaarverslagen"
-    inhoud: >+
+    inhoud: >-
       # Druk. Druk. Druk.
 
 
       Jaarverslag of brochure. Mat, glossy of old skool letterpress. Drukwerk is
       mijn speeltuin. Met een zwak voor typografie en uitgekiende bladspiegels
-      zorg ik voor drukwerk dat magisch voelt.
-
+      zorg ik voor [drukwerk](/grafisch-ontwerp) dat magisch voelt.
   - kleur: Roos
     anker: "#website"
     inhoud: >-
