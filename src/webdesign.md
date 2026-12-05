@@ -1,9 +1,6 @@
 ---
 title: Grafisch ontwerp
-description: >-
-  Less is more. Zeker online. Een goede website is duidelijk, snel &
-  toegankelijk voor iedereen. Ik ontwerp sites zonder poespas, maar mét pit. I
-  ❤️ webdesign.
+description: "\_logo’s,\_huisstijlen,\_onberispelijke bladspiegels\_en\_toegankelijke websites"
 layout: landing
 kleur: roos-rood
 ---
