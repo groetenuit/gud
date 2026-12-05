@@ -1,16 +1,17 @@
 ---
 title: Webdesign en ontwikkeling van toegankelijke websites
-description: >-
-  Less is more. Zeker online. Een goede website is duidelijk, snel &
-  toegankelijk voor iedereen. Ik ontwerp sites zonder poespas, maar mét pit. I
-  ❤️ webdesign.
-layout: home
-kleur: Rood
+description: Less is more. Zeker online. Een goede website is duidelijk, snel & toegankelijk voor iedereen. Ik ontwerp sites zonder poespas, maar mét pit. I ❤️ webdesign.
+layout: landing
+kleur: roos-rood
+featured_image: /images/landing-W.svg
 ---
-# Webdesign &amp; ontwikkeling
+### Less is more. Zeker online.
 
-Less is more. Zeker online. Een goede website is duidelijk, toegankelijk en loopt als een tierelier.  
-Goed gedaan, is goed gevonden.
+# Webdesign & ontwikkeling
+
+Een goede website is duidelijk, toegankelijk en loopt als een tierelier.
+
+## Goed gedaan, is goed gevonden.
 
 Ik ontzorg je van A tot Z. Van onberispelijk design tot ontwikkeling, helemaal SEO-friendly en 100% toegankelijk. Daar ga ik voor.
 
