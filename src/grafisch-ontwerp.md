@@ -2,7 +2,7 @@
 title: Grafisch ontwerp
 description: "\_logo’s,\_huisstijlen,\_onberispelijke bladspiegels\_en\_toegankelijke websites"
 layout: landing
-kleur: roos-rood
+kleur: blauw-creme
 ---
 Vanuit mijn hometown Dendermonde (het bruisende New York van de Scheldevallei) ontwerp ik logo’s, huisstijlen, onberispelijke bladspiegels en toegankelijke websites.
 
