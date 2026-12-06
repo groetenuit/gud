@@ -4,6 +4,8 @@ description: "\_logo’s,\_huisstijlen,\_onberispelijke bladspiegels\_en\_toegan
 layout: landing
 kleur: blauw-creme
 ---
+### Braaf als het moet, stout als het mag.
+
 # Grafisch ontwerp
 
 Vanuit mijn hometown Dendermonde (het bruisende New York van de Scheldevallei) ontwerp ik logo’s, huisstijlen, onberispelijke bladspiegels en toegankelijke websites.
