@@ -75,7 +75,7 @@ content:
       - { name: body, label: Inhoud, type: rich-text, description: "Link naar een andere pagina: kies Link en typ het pad met een slash op het einde, bv. /services/, /contact/, /portfolio/, /website-en-webontwikkeling/ of /werk/projectnaam/. Naar een blok op een pagina: /services/#logo (het anker van het blok). Extern: de volledige url, bv. https://voorbeeld.be." }
 
   # Landingspagina's: losse pagina's rechtstreeks in src/ (bv. website-en-webontwikkeling.md).
-  # De bestandsnaam wordt de url: grafisch-ontwerp.md is te vinden op /webdesign/.
+  # De bestandsnaam wordt de url: grafisch-ontwerp.md is te vinden op /grafisch-ontwerp/.
   # Nieuwe pagina's maak je hier aan; ze worden automatisch een pagina op de site.
   # Staat er in src/ een bestand dat hier niet in hoort? Zet de bestandsnaam dan bij "exclude".
   - name: paginas
@@ -97,6 +97,7 @@ content:
           values:
             - { value: rood-licht, label: "Rood met lichte tekst" }
             - { value: roos-rood, label: "Roos met rode tekst" }
+            - { value: blauw-creme, label: "Blauw met lichte tekst" }
             - { value: Donkerbruin, label: "Donkerbruin" }
             - { value: Geel, label: "Geel" }
             - { value: Blauw, label: "Blauw" }
