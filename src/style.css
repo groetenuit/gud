@@ -358,7 +358,6 @@ body:has(.service-block) .bar.is-donker .custom-logo { filter: invert(1) brightn
 
 .landing h3 {
   grid-column: 2 / span 4;
-  max-width: 14ch;
   font-size: var(--text-xl);
   line-height: 1.1;
   font-weight: 700;
