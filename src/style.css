@@ -357,7 +357,7 @@ body:has(.service-block) .bar.is-donker .custom-logo { filter: invert(1) brightn
 .landing > * { margin: 0; }
 
 .landing h3 {
-  grid-column: 3 / span 4;
+  grid-column: 2 / span 4;
   max-width: 14ch;
   font-size: var(--text-xl);
   line-height: 1.1;
@@ -378,7 +378,7 @@ body:has(.service-block) .bar.is-donker .custom-logo { filter: invert(1) brightn
   z-index: 1;
 }
 .landing :is(p, h2, ul, ol) {
-  grid-column: 3 / span 4;          /* de tekstkolom begint iets rechts van de titel */
+  grid-column: 2 / span 4;          /* de tekstkolom begint iets rechts van de titel */
   font-size: var(--text-base);
   line-height: 1.4;
   position: relative;
