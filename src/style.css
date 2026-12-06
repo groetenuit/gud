@@ -368,7 +368,7 @@ body:has(.service-block) .bar.is-donker .custom-logo { filter: invert(1) brightn
   grid-column: 1 / -1;
   margin-top: clamp(1.5rem, 5vw, 4rem) !important;
   margin-bottom: clamp(1rem, 3vw, 2.5rem) !important;
-  font-size: clamp(2.75rem, 9vw, 9rem);
+  font-size: clamp(2.45rem, 8vw, 8rem);
   line-height: 0.95;
   font-weight: 700;
   letter-spacing: -0.02em;
