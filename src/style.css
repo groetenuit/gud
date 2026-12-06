@@ -357,7 +357,7 @@ body:has(.service-block) .bar.is-donker .custom-logo { filter: invert(1) brightn
 .landing > * { margin: 0; }
 
 .landing h3 {
-  grid-column: 1 / span 4;
+  grid-column: 3 / span 4;
   max-width: 14ch;
   font-size: var(--text-xl);
   line-height: 1.1;
@@ -365,7 +365,7 @@ body:has(.service-block) .bar.is-donker .custom-logo { filter: invert(1) brightn
   text-wrap: balance;
 }
 .landing h1 {
-  grid-column: 1 / -1;
+  grid-column: 2 / 5;
   margin-top: clamp(1.5rem, 5vw, 4rem) !important;
   margin-bottom: clamp(1rem, 3vw, 2.5rem) !important;
   font-size: clamp(2.15rem, 6vw, 6rem);
@@ -378,8 +378,7 @@ body:has(.service-block) .bar.is-donker .custom-logo { filter: invert(1) brightn
   z-index: 1;
 }
 .landing :is(p, h2, ul, ol) {
-  grid-column: 2 / span 4;          /* de tekstkolom begint iets rechts van de titel */
-  max-width: 34ch;
+  grid-column: 3 / span 4;          /* de tekstkolom begint iets rechts van de titel */
   font-size: var(--text-base);
   line-height: 1.4;
   position: relative;
