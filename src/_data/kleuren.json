@@ -8,6 +8,6 @@
   "lavendel":    { "label": "Lavendel",    "bg": "var(--lavendel)",    "ink": "var(--zwart)" },
   "nacht":       { "label": "Nacht",       "bg": "var(--nacht)",       "ink": "var(--creme)" },
   "rood-licht":  { "label": "Rood, lichte tekst", "bg": "var(--rood)", "ink": "var(--creme)" },
-  "roos-rood":   { "label": "Roos, rode tekst",   "bg": "var(--roos)", "ink": "var(--rood)" }
-  "blauw-blauw":   { "label": "Blauw, lichte tekst",   "bg": "var(--blauw)", "ink": "var(--creme)" }
+  "roos-rood":   { "label": "Roos, rode tekst",   "bg": "var(--roos)", "ink": "var(--rood)" },
+  "blauw-creme":   { "label": "Blauw, lichte tekst",   "bg": "var(--blauw)", "ink": "var(--creme)" }
 }
