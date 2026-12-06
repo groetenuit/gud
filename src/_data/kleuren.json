@@ -9,4 +9,5 @@
   "nacht":       { "label": "Nacht",       "bg": "var(--nacht)",       "ink": "var(--creme)" },
   "rood-licht":  { "label": "Rood, lichte tekst", "bg": "var(--rood)", "ink": "var(--creme)" },
   "roos-rood":   { "label": "Roos, rode tekst",   "bg": "var(--roos)", "ink": "var(--rood)" }
+  "blauw-blauw":   { "label": "Blauw, lichte tekst",   "bg": "var(--Blauw)", "ink": "var(--creme)" }
 }
