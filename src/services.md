@@ -57,8 +57,8 @@ blokken:
 
       Ik beleef weinig plezier aan contentstrategie en contentplannen, noch aan
       targetting of powered customer engagement. Gelukkig zijn er andere die dat
-      wel leuk vinden. Wat ik wel doe, zijn [prentjes](/social-media) maken en
-      [tekstjes schrijven](/social-media). Braaf als het moet, stout als het
+      wel leuk vinden. Wat ik wel doe, zijn [prentjes](/sociale-media) maken en
+      [tekstjes schrijven](/sociale-media). Braaf als het moet, stout als het
       mag.
 ---
 Ik ben Kris, ontwerper. In een vorig leven was ik founding father van [Omygod](https://omygod.be/). Na ruim 24 jaar besloot ik mijn carrière een andere wending te geven met minder moeten en meer mogen. Vanuit die optiek heb ik Groeten uit Dendermonde opgestart, een grafisch ontwerpbureau waar fijne opdrachten en het uitwerken van eigen ideeën centraal staan.
