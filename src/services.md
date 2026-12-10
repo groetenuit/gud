@@ -37,7 +37,7 @@ blokken:
       Jaarverslag of brochure. Mat, glossy of old skool letterpress. Drukwerk is
       mijn speeltuin. Met een zwak voor typografie en uitgekiende bladspiegels
       zorg ik voor [drukwerk](/grafisch-ontwerp) dat magisch voelt.
-  - kleur: Roos
+  - kleur: Blauw
     anker: "#website"
     inhoud: >-
       # Web
@@ -49,6 +49,17 @@ blokken:
 
       Ik ontwerp [websites zonder poespas](/website-en-webontwikkeling), maar
       mét pit.
+  - kleur: Roos
+    anker: "#socials"
+    inhoud: >-
+      # Socials. Zucht.
+
+
+      Ik beleef weinig plezier aan contentstrategie en contentplannen, noch aan
+      targetting of powered customer engagement. Gelukkig zijn er andere die dat
+      wel leuk vinden. Wat ik wel doe, zijn [prentjes](/social-media) maken en
+      [tekstjes schrijven](/social-media). Braaf als het moet, stout als het
+      mag.
 ---
 Ik ben Kris, ontwerper. In een vorig leven was ik founding father van [Omygod](https://omygod.be/). Na ruim 24 jaar besloot ik mijn carrière een andere wending te geven met minder moeten en meer mogen. Vanuit die optiek heb ik Groeten uit Dendermonde opgestart, een grafisch ontwerpbureau waar fijne opdrachten en het uitwerken van eigen ideeën centraal staan.
 
