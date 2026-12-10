@@ -5,7 +5,7 @@ description: >-
   toegankelijk voor iedereen. Ik ontwerp sites zonder poespas, maar mét pit. I
   ❤️ webdesign.
 layout: landing
-kleur: roos-rood
+kleur: rood-licht
 ---
 ### Nø socials.
 
