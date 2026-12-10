@@ -9,7 +9,7 @@ kleur: rood-licht
 ---
 ### Nø socials.
 
-# Social media
+# Sociale media
 
 Excuus voor mijn vrijpostigheid, maar ik beleef geen hol aan contentstrategie en contentplannen, noch aan targetting of powered customer engagement. Gelukkig zijn er andere die dat wel leuk vinden. Je vindt hen her en der op het web. Zoek! `Hashtag zoek`!
 
